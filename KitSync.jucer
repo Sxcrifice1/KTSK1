@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="B2MZip" name="KITSYNC" projectType="audioplug" useAppConfig="0"
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" headerPath="Source/SoundTouch"
+              companyEmail="clydesstudio@gmail.com" companyWebsite="https://clydes.com.br/"
+              companyCopyright="Copyright (c) 2026 Clydes. All Rights Reserved."
+              companyName="Clydes" version="1" maxBinaryFileSize="20971520">
+  <MAINGROUP id="EaU8ym" name="KITSYNC">
+    <GROUP id="{8C19CE98-559A-C982-D9EC-552802441EBC}" name="Source">
+      <GROUP id="{A6E73B4B-9A24-A5F5-59B6-8869B215B919}" name="assets">
+        <GROUP id="{8F1960EE-FCB3-095A-8E6A-12BA0273A530}" name="SVGFILES">
+          <FILE id="iwcAxw" name="Cancel.svg" compile="0" resource="0" file="Source/assets/SVGFILES/Cancel.svg"/>
+          <FILE id="PazEBk" name="Dice.svg" compile="0" resource="0" file="Source/assets/SVGFILES/Dice.svg"/>
+          <FILE id="Rp8Fr3" name="dotsrotate.svg" compile="0" resource="0" file="Source/assets/SVGFILES/dotsrotate.svg"/>
+          <FILE id="x06cuR" name="Download.svg" compile="0" resource="0" file="Source/assets/SVGFILES/Download.svg"/>
+          <FILE id="oikVnX" name="InsertWhiteSpace.svg" compile="0" resource="0"
+                file="Source/assets/SVGFILES/InsertWhiteSpace.svg"/>
+          <FILE id="Ze7zns" name="Knob.svg" compile="0" resource="0" file="Source/assets/SVGFILES/Knob.svg"/>
+          <FILE id="y3q2D8" name="loop.svg" compile="0" resource="0" file="Source/assets/SVGFILES/loop.svg"/>
+          <FILE id="T14SqL" name="lupa.svg" compile="0" resource="0" file="Source/assets/SVGFILES/lupa.svg"/>
+          <FILE id="zMsYcn" name="magnet.svg" compile="0" resource="0" file="Source/assets/SVGFILES/magnet.svg"/>
+          <FILE id="IXo75R" name="mais.svg" compile="0" resource="0" file="Source/assets/SVGFILES/mais.svg"/>
+          <FILE id="tvuy0q" name="MusicFolder.svg" compile="0" resource="0" file="Source/assets/SVGFILES/MusicFolder.svg"/>
+          <FILE id="U8kytO" name="play.svg" compile="0" resource="0" file="Source/assets/SVGFILES/play.svg"/>
+          <FILE id="U6LUq8" name="profile.svg" compile="0" resource="0" file="Source/assets/SVGFILES/profile.svg"/>
+          <FILE id="bAdOMN" name="Setabaixo.svg" compile="0" resource="0" file="Source/assets/SVGFILES/Setabaixo.svg"/>
+          <FILE id="tEBIPj" name="settings.svg" compile="0" resource="0" file="Source/assets/SVGFILES/settings.svg"/>
+          <FILE id="DQy8Dq" name="ShareRounded.svg" compile="0" resource="0"
+                file="Source/assets/SVGFILES/ShareRounded.svg"/>
+          <FILE id="bWM4gZ" name="shop.svg" compile="0" resource="0" file="Source/assets/SVGFILES/shop.svg"/>
+          <FILE id="Z26nHY" name="stop.svg" compile="0" resource="0" file="Source/assets/SVGFILES/stop.svg"/>
+          <FILE id="hqSeCl" name="trade.svg" compile="0" resource="0" file="Source/assets/SVGFILES/trade.svg"/>
+          <FILE id="rUj1VV" name="Trash.svg" compile="0" resource="0" file="Source/assets/SVGFILES/Trash.svg"/>
+        </GROUP>
+        <FILE id="cELDSS" name="atualizacao.png" compile="0" resource="0" file="Source/assets/atualizacao.png"/>
+        <FILE id="f51ADI" name="BGKITS.png" compile="0" resource="0" file="Source/assets/BGKITS.png"/>
+        <FILE id="Wpycpy" name="block.png" compile="0" resource="0" file="Source/assets/block.png"/>
+        <FILE id="TEbpkU" name="Folder.png" compile="0" resource="0" file="Source/assets/Folder.png"/>
+        <FILE id="CxcS7n" name="Knob.png" compile="0" resource="0" file="Source/assets/Knob.png"/>
+        <FILE id="UrOU3Q" name="logo.svg" compile="0" resource="0" file="Source/assets/logo.svg"/>
+        <FILE id="Drn8a0" name="loop.png" compile="0" resource="0" file="Source/assets/loop.png"/>
+        <FILE id="v1OwiJ" name="magnet.png" compile="0" resource="0" file="Source/assets/magnet.png"/>
+        <FILE id="cPqxIs" name="play.png" compile="0" resource="0" file="Source/assets/play.png"/>
+        <FILE id="DFRY9O" name="Prancheta 4.png" compile="0" resource="0" file="Source/assets/Prancheta 4.png"/>
+        <FILE id="StOAIG" name="Prancheta 5.png" compile="0" resource="0" file="Source/assets/Prancheta 5.png"/>
+        <FILE id="ucl8Vk" name="setadireita.png" compile="0" resource="0" file="Source/assets/setadireita.png"/>
+        <FILE id="e6JT6t" name="setaesquerda.png" compile="0" resource="0"
+              file="Source/assets/setaesquerda.png"/>
+        <FILE id="SnyR7Y" name="Stop.png" compile="0" resource="0" file="Source/assets/Stop.png"/>
+        <FILE id="G7wT8d" name="TRADE.png" compile="0" resource="0" file="Source/assets/TRADE.png"/>
+        <FILE id="q5g55Z" name="TRADEpup.png" compile="0" resource="0" file="Source/assets/TRADEpup.png"/>
+        <FILE id="OD02fq" name="Volume.png" compile="0" resource="0" file="Source/assets/Volume.png"/>
+        <FILE id="pDR7KZ" name="waning.png" compile="0" resource="0" file="Source/assets/waning.png"/>
+      </GROUP>
+      <GROUP id="{FFCDFFA6-08D4-DB1B-7669-3895B45B6B71}" name="SoundTouch">
+        <FILE id="G7TgZo" name="AAFilter.cpp" compile="1" resource="0" file="Source/SoundTouch/AAFilter.cpp"/>
+        <FILE id="LfWzsB" name="AAFilter.h" compile="0" resource="0" file="Source/SoundTouch/AAFilter.h"/>
+        <FILE id="hVe1j7" name="BPMDetect.cpp" compile="1" resource="0" file="Source/SoundTouch/BPMDetect.cpp"/>
+        <FILE id="Frqa9m" name="BPMDetect.h" compile="0" resource="0" file="Source/SoundTouch/BPMDetect.h"/>
+        <FILE id="PnZD1g" name="cpu_detect.h" compile="0" resource="0" file="Source/SoundTouch/cpu_detect.h"/>
+        <FILE id="qHDLNV" name="cpu_detect_x86.cpp" compile="1" resource="0"
+              file="Source/SoundTouch/cpu_detect_x86.cpp"/>
+        <FILE id="t0MSF1" name="FIFOSampleBuffer.cpp" compile="1" resource="0"
+              file="Source/SoundTouch/FIFOSampleBuffer.cpp"/>
+        <FILE id="YOFoGF" name="FIFOSampleBuffer.h" compile="0" resource="0"
+              file="Source/SoundTouch/FIFOSampleBuffer.h"/>
+        <FILE id="iYbAse" name="FIFOSamplePipe.h" compile="0" resource="0"
+              file="Source/SoundTouch/FIFOSamplePipe.h"/>
+        <FILE id="quURJ7" name="FIRFilter.cpp" compile="1" resource="0" file="Source/SoundTouch/FIRFilter.cpp"/>
+        <FILE id="BENzHb" name="FIRFilter.h" compile="0" resource="0" file="Source/SoundTouch/FIRFilter.h"/>
+        <FILE id="E6TIVv" name="InterpolateCubic.cpp" compile="1" resource="0"
+              file="Source/SoundTouch/InterpolateCubic.cpp"/>
+        <FILE id="wd35Bo" name="InterpolateCubic.h" compile="0" resource="0"
+              file="Source/SoundTouch/InterpolateCubic.h"/>
+        <FILE id="JCESD1" name="InterpolateLinear.cpp" compile="1" resource="0"
+              file="Source/SoundTouch/InterpolateLinear.cpp"/>
+        <FILE id="CIlHLZ" name="InterpolateLinear.h" compile="0" resource="0"
+              file="Source/SoundTouch/InterpolateLinear.h"/>
+        <FILE id="uOnB46" name="InterpolateShannon.cpp" compile="1" resource="0"
+              file="Source/SoundTouch/InterpolateShannon.cpp"/>
+        <FILE id="STorED" name="InterpolateShannon.h" compile="0" resource="0"
+              file="Source/SoundTouch/InterpolateShannon.h"/>
+        <FILE id="SGmXtJ" name="Makefile.am" compile="0" resource="0" file="Source/SoundTouch/Makefile.am"/>
+        <FILE id="f6Dy9q" name="mmx_optimized.cpp" compile="1" resource="0"
+              file="Source/SoundTouch/mmx_optimized.cpp"/>
+        <FILE id="CPKEFx" name="PeakFinder.cpp" compile="1" resource="0" file="Source/SoundTouch/PeakFinder.cpp"/>
+        <FILE id="w7MvB2" name="PeakFinder.h" compile="0" resource="0" file="Source/SoundTouch/PeakFinder.h"/>
+        <FILE id="oPX8m3" name="RateTransposer.cpp" compile="1" resource="0"
+              file="Source/SoundTouch/RateTransposer.cpp"/>
+        <FILE id="flLOLk" name="RateTransposer.h" compile="0" resource="0"
+              file="Source/SoundTouch/RateTransposer.h"/>
+        <FILE id="OhQZAn" name="SoundTouch.cpp" compile="1" resource="0" file="Source/SoundTouch/SoundTouch.cpp"/>
+        <FILE id="vKDTHt" name="SoundTouch.h" compile="0" resource="0" file="Source/SoundTouch/SoundTouch.h"/>
+        <FILE id="dqecYJ" name="SoundTouch.sln" compile="0" resource="0" file="Source/SoundTouch/SoundTouch.sln"/>
+        <FILE id="UqK5Dq" name="SoundTouch.vcxproj" compile="0" resource="0"
+              file="Source/SoundTouch/SoundTouch.vcxproj"/>
+        <FILE id="vHnbNy" name="soundtouch_config.h" compile="0" resource="0"
+              file="Source/SoundTouch/soundtouch_config.h"/>
+        <FILE id="bQCZtT" name="soundtouch_config.h.in" compile="0" resource="0"
+              file="Source/SoundTouch/soundtouch_config.h.in"/>
+        <FILE id="qYUcdl" name="sse_optimized.cpp" compile="1" resource="0"
+              file="Source/SoundTouch/sse_optimized.cpp"/>
+        <FILE id="NK00JJ" name="STTypes.h" compile="0" resource="0" file="Source/SoundTouch/STTypes.h"/>
+        <FILE id="vGdGXj" name="TDStretch.cpp" compile="1" resource="0" file="Source/SoundTouch/TDStretch.cpp"/>
+        <FILE id="QUyLWD" name="TDStretch.h" compile="0" resource="0" file="Source/SoundTouch/TDStretch.h"/>
+      </GROUP>
+      <FILE id="Dlwf8B" name="AudioPlayerComponent.cpp" compile="1" resource="0"
+            file="Source/AudioPlayerComponent.cpp"/>
+      <FILE id="K1Sx6R" name="AudioPlayerComponent.h" compile="0" resource="0"
+            file="Source/AudioPlayerComponent.h"/>
+      <FILE id="lgGtbl" name="BufferManager.cpp" compile="1" resource="0"
+            file="Source/BufferManager.cpp"/>
+      <FILE id="iLJ82v" name="BufferManager.h" compile="0" resource="0" file="Source/BufferManager.h"/>
+      <FILE id="kY0YdC" name="CloudAssetBrowser.cpp" compile="1" resource="0"
+            file="Source/CloudAssetBrowser.cpp"/>
+      <FILE id="uaJhgT" name="CloudAssetBrowser.h" compile="0" resource="0"
+            file="Source/CloudAssetBrowser.h"/>
+      <FILE id="lVFlz6" name="CloudflareAPI.cpp" compile="1" resource="0"
+            file="Source/CloudflareAPI.cpp"/>
+      <FILE id="YCftuv" name="CloudflareAPI.h" compile="0" resource="0" file="Source/CloudflareAPI.h"/>
+      <FILE id="fnzrpi" name="FlatButtonLookAndFeel.h" compile="0" resource="0"
+            file="Source/FlatButtonLookAndFeel.h"/>
+      <FILE id="HJ3s73" name="GifBackgroundComponent.h" compile="0" resource="0"
+            file="Source/GifBackgroundComponent.h"/>
+      <FILE id="N059xf" name="KitSyncTypes.h" compile="0" resource="0" file="Source/KitSyncTypes.h"/>
+      <FILE id="hTcqE0" name="MainComponent.cpp" compile="1" resource="0"
+            file="Source/MainComponent.cpp"/>
+      <FILE id="YLCxx4" name="MainComponent.h" compile="0" resource="0" file="Source/MainComponent.h"/>
+      <FILE id="Hq6TWD" name="MetaDataManager.cpp" compile="1" resource="0"
+            file="Source/MetaDataManager.cpp"/>
+      <FILE id="oNQqie" name="MetaDataManager.h" compile="0" resource="0"
+            file="Source/MetaDataManager.h"/>
+      <FILE id="WNSbNg" name="ModernSidebarComponent.h" compile="0" resource="0"
+            file="Source/ModernSidebarComponent.h"/>
+      <FILE id="irCCC1" name="PlaceholderPage.h" compile="0" resource="0"
+            file="Source/PlaceholderPage.h"/>
+      <FILE id="vn6shZ" name="PluginEditor.cpp" compile="1" resource="0"
+            file="Source/PluginEditor.cpp"/>
+      <FILE id="t3Xlmj" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
+      <FILE id="eJjEIJ" name="PluginProcessor.cpp" compile="1" resource="0"
+            file="Source/PluginProcessor.cpp"/>
+      <FILE id="JM1Qn4" name="PluginProcessor.h" compile="0" resource="0"
+            file="Source/PluginProcessor.h"/>
+      <FILE id="fDW0ZC" name="ProfileComponent.h" compile="0" resource="0"
+            file="Source/ProfileComponent.h"/>
+      <FILE id="QZdkb4" name="SecurityMonitor.cpp" compile="1" resource="0"
+            file="Source/SecurityMonitor.cpp"/>
+      <FILE id="l2bHJ4" name="SecurityMonitor.h" compile="0" resource="0"
+            file="Source/SecurityMonitor.h"/>
+      <FILE id="RaoOUt" name="SoundTouchAudioSource.cpp" compile="1" resource="0"
+            file="Source/SoundTouchAudioSource.cpp"/>
+      <FILE id="rwVsu6" name="SoundTouchAudioSource.h" compile="0" resource="0"
+            file="Source/SoundTouchAudioSource.h"/>
+      <FILE id="Jj0b84" name="TradeComponent.cpp" compile="1" resource="0"
+            file="Source/TradeComponent.cpp"/>
+      <FILE id="jg1GTZ" name="TradeComponent.h" compile="0" resource="0"
+            file="Source/TradeComponent.h"/>
+      <FILE id="nmxxrJ" name="TradeUploadJob.h" compile="0" resource="0"
+            file="Source/TradeUploadJob.h"/>
+      <FILE id="qucE1d" name="TradeUploadManager.h" compile="0" resource="0"
+            file="Source/TradeUploadManager.h"/>
+      <FILE id="Zy7e33" name="WaveformDisplay.cpp" compile="1" resource="0"
+            file="Source/WaveformDisplay.cpp"/>
+      <FILE id="HvmjUE" name="WaveformDisplay.h" compile="0" resource="0"
+            file="Source/WaveformDisplay.h"/>
+    </GROUP>
+  </MAINGROUP>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_plugin_client" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors_headless" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="1"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1" JUCE_VST3_CAN_REPLACE_VST2="0"
+               JUCE_USE_MP3AUDIOFORMAT="1" JUCE_USE_LAME_AUDIO_FORMAT="1" JUCE_USE_WINDOWS_MEDIA_FORMAT="1"
+               JUCE_USE_OGGVORBIS="1" JUCE_USE_FLAC="1" JUCE_USE_WIN_WEBVIEW2_WITH_STATIC_LINKING="1"
+               JUCE_WEB_BROWSER="1" JUCE_USE_WIN_WEBVIEW2="1" JUCE_ENABLE_LIVE_CONSTANT_EDITOR="1"/>
+  <EXPORTFORMATS>
+    <VS2022 targetFolder="Builds/VisualStudio2022" extraDefs="JUCE_USE_HARFBUZZ=1&#10;JUCE_MODAL_LOOPS_PERMITTED=1">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="KitSync"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="KitSync"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../../../../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../../../../JUCE/modules"/>
+      </MODULEPATHS>
+    </VS2022>
+  </EXPORTFORMATS>
+</JUCERPROJECT>

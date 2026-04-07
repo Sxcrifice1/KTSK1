@@ -1,0 +1,23 @@
+# Compilação e Binários do JUCE / Visual Studio
+Builds/
+JuceLibraryCode/
+.vs/
+*.user
+*.ncb
+*.suo
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.obj
+*.iobj
+*.ipdb
+*.tlog
+*.idb
+
+# Mac/OSX
+.DS_Store
+
+# Git LFS
+*.dll
+*.exe
